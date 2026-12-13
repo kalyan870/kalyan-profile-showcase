@@ -1,5 +1,7 @@
 # Kalyan | AI & Full-Stack Profile Showcase
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyan-profile-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyan-profile-showcase) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/kalyan-profile-showcase)
+
 ![Kalyan professional portrait](./assets/profile-portrait.png)
 
 A short film and presentation library covering my portfolio, LinkedIn profile, and GitHub projects. The 5:58 film is 1080p with background music only and no narration.
