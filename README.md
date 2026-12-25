@@ -1,6 +1,6 @@
 # Kalyan | AI & Full-Stack Profile Showcase
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyan-profile-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyan-profile-showcase) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/kalyan-profile-showcase)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyan-profile-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyan-profile-showcase)
 
 ![Kalyan professional portrait](./assets/profile-portrait.png)
 
@@ -18,7 +18,7 @@ All files below are attached to the [v1.0.0 release](https://github.com/kalyan87
 | --- | --- | --- |
 | Combined GitHub, LinkedIn, and portfolio presentation | [PPTX](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_GitHub_LinkedIn_Portfolio_Combined_Final.pptx) | [PDF](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_GitHub_LinkedIn_Portfolio_Combined_Final.pdf) |
 | LinkedIn profile overview with supplied visuals | [PPTX](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_LinkedIn_Profile_Overview_Visual_Enhanced.pptx) | [PDF](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_LinkedIn_Profile_Overview_Visual_Enhanced.pdf) |
-| Architecture and technology catalog for all 53 repositories | [PPTX](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_All_53_Repo_Architecture_Tools.pptx) | [PDF](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_All_53_Repo_Architecture_Tools.pdf) |
+| Historical architecture and technology catalog covering a 53-repository snapshot | [PPTX](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_All_53_Repo_Architecture_Tools.pptx) | [PDF](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_All_53_Repo_Architecture_Tools.pdf) |
 | Portfolio overview and repository stack | [PPTX](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_Portfolio_Company_Presentation_With_Repository_Stack.pptx) | [PDF](https://github.com/kalyan870/kalyan-profile-showcase/releases/download/v1.0.0/Kalyan_Portfolio_Company_Presentation_With_Repository_Stack.pdf) |
 
 For project-by-project downloads, use the [individual project index](./individual-downloads.md). Each repository has separate PowerPoint, PDF, and explanation-document downloads.
